@@ -3,7 +3,7 @@
 > **Hundred eyes. One verdict.**
 > LLM 生成候选 PoC，一次性沙箱裁决真相。AI 说了不算，证据说了算。
 
-[![CI](https://github.com/SKunAether/argus/actions/workflows/ci.yml/badge.svg)](https://github.com/SKunAether/argus/actions/workflows/ci.yml)
+[![CI](https://github.com/KunSec/argus/actions/workflows/ci.yml/badge.svg)](https://github.com/KunSec/argus/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/sandbox-Docker-2496ED?logo=docker)](https://www.docker.com/)
